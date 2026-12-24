@@ -1,0 +1,14 @@
+Joao V. Waldrich <contact@waldrich.lu>
+
+The engine, in engine/keepassxc, is the core of KeePassXC 2.8.0, by the KeePassXC Team and the authors of KeePassX
+(GPL-2.0 or GPL-3.0): https://github.com/keepassxreboot/keepassxc
+All cryptography and the reading and writing of KDBX files are theirs. See engine/README.md.
+Its Portuguese and Spanish texts, in engine/i18n, are by the translators of KeePassXC.
+QtIOCompressor, inside of it, by Nokia (LGPL-2.1 or GPL-3.0)
+zxcvbn in C, inside of it, by Tony Evans (MIT)
+Vitro KeePass is not made by, affiliated with or supported by the KeePassXC Team or KeePass.
+
+Botan, by Jack Lloyd and others (BSD-2-Clause): https://botan.randombit.net
+The words of the passphrases, in engine/eff_large.wordlist: the long list of the Electronic Frontier Foundation (CC-BY-4.0):
+https://www.eff.org/deeplinks/2016/07/new-wordlists-random-passphrases
+Glyphs from Material Symbols, by Google (Apache-2.0, see LICENSES/material-symbols.txt)
