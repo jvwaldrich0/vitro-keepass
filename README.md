@@ -65,7 +65,7 @@ The cryptography and the reading and writing of vaults are **not mine**: they ar
 
 ## Not here
 
-These need more than could be done and tested well: browser integration, SSH agent, quick unlock, hardware keys as YubiKey, Auto-Type, importing from other formats, several vaults at once. A vault that needs a hardware key doesn't open. KeePassXC has all of them, and works on the same file.
+These need more than could be done and tested well: browser integration, SSH agent, quick unlock, hardware keys as YubiKey, Auto-Type, importing from other formats, several vaults at once, choosing the icon of an entry, opening an attachment without saving it first. A vault that needs a hardware key doesn't open. KeePassXC has all of them, and works on the same file.
 
 Vitro KeePass is not made by, affiliated with or supported by the KeePassXC Team or KeePass.
 
