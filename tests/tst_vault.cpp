@@ -221,7 +221,7 @@ private Q_SLOTS:
         vault.lock();
         QVERIFY(!vault.isOpen());
         const QByteArray good = bytes(path);
-        QVERIFY(unlock(vault, path, u"wrong"_s) != u"open"_s);
+        QVERIFY(unlock(vault, path, u"wrong"_s).startsWith("This password"_L1));
         QVERIFY(unlock(vault, m_dir.filePath(u"none.kdbx"_s)) != u"open"_s);
         QByteArray bad = good;
         bad[bad.size() / 2] = char(bad.at(bad.size() / 2) ^ 1); // one bit

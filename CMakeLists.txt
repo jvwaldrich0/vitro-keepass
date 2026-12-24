@@ -48,7 +48,7 @@ if(TARGET Qt6::Test)
     target_link_libraries(tst_vault PRIVATE engine Qt6::DBus Qt6::Qml Qt6::Test Qt6::Gui KF6::GuiAddons)
     add_test(NAME vault COMMAND tst_vault)
     add_test(NAME secrets COMMAND python3 ${CMAKE_SOURCE_DIR}/tests/secrets.py $<TARGET_FILE:vitro-keepass>)
-    set_tests_properties(vault secrets PROPERTIES TIMEOUT 120)
+    set_tests_properties(vault secrets PROPERTIES TIMEOUT 120 SKIP_RETURN_CODE 77)
     set_tests_properties(vault PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 endif()
 

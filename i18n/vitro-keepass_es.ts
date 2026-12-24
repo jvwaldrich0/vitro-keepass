@@ -111,109 +111,109 @@
         <translation>Papelera</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="100"/>
+        <location filename="../qml/Details.qml" line="101"/>
         <source>Without a title</source>
         <translation>Sin título</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="104"/>
+        <location filename="../qml/Details.qml" line="105"/>
         <source>Username</source>
         <translation>Usuario</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="107"/>
+        <location filename="../qml/Details.qml" line="108"/>
         <source>Password</source>
         <translation>Contraseña</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="129"/>
+        <location filename="../qml/Details.qml" line="130"/>
         <source>Copy code</source>
         <translation>Copiar código</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="137"/>
+        <location filename="../qml/Details.qml" line="138"/>
         <source>One-time code</source>
         <translation>Código de un solo uso</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="145"/>
+        <location filename="../qml/Details.qml" line="146"/>
         <source>Copy</source>
         <translation>Copiar</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="148"/>
+        <location filename="../qml/Details.qml" line="149"/>
         <source>Website</source>
         <translation>Sitio web</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="159"/>
+        <location filename="../qml/Details.qml" line="160"/>
         <source>Notes</source>
         <translation>Notas</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="169"/>
+        <location filename="../qml/Details.qml" line="170"/>
         <source>Expired on %1</source>
         <translation>Caducó el %1</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="169"/>
+        <location filename="../qml/Details.qml" line="170"/>
         <source>Expires on %1</source>
         <translation>Caduca el %1</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="175"/>
+        <location filename="../qml/Details.qml" line="176"/>
         <source>Attachments</source>
         <translation>Adjuntos</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="176"/>
-        <location filename="../qml/Details.qml" line="257"/>
+        <location filename="../qml/Details.qml" line="177"/>
+        <location filename="../qml/Details.qml" line="258"/>
         <source>Attach a file</source>
         <translation>Adjuntar un archivo</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="193"/>
-        <location filename="../qml/Details.qml" line="261"/>
+        <location filename="../qml/Details.qml" line="194"/>
+        <location filename="../qml/Details.qml" line="262"/>
         <source>Save a copy</source>
         <translation>Guardar una copia</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="194"/>
+        <location filename="../qml/Details.qml" line="195"/>
         <source>Remove</source>
         <translation>Quitar</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="198"/>
+        <location filename="../qml/Details.qml" line="199"/>
         <source>None. Files can be dropped here.</source>
         <translation>Ninguno. Puedes soltar archivos aquí.</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="215"/>
+        <location filename="../qml/Details.qml" line="216"/>
         <source>Earlier versions: %1</source>
         <translation>Versiones anteriores: %1</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="239"/>
+        <location filename="../qml/Details.qml" line="240"/>
         <source>Go back to this one</source>
         <translation>Volver a esta</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="239"/>
+        <location filename="../qml/Details.qml" line="240"/>
         <source>Back to how it was on %1</source>
         <translation>De vuelta a como estaba el %1</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="240"/>
+        <location filename="../qml/Details.qml" line="241"/>
         <source>Delete this version</source>
         <translation>Eliminar esta versión</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="244"/>
+        <location filename="../qml/Details.qml" line="245"/>
         <source>Changed on %1. Created on %2.</source>
         <translation>Modificada el %1. Creada el %2.</translation>
     </message>
     <message>
-        <location filename="../qml/Details.qml" line="263"/>
+        <location filename="../qml/Details.qml" line="264"/>
         <source>Saved, without encryption</source>
         <translation>Guardado, sin cifrar</translation>
     </message>
@@ -430,43 +430,43 @@
 <context>
     <name>KeyFields</name>
     <message>
-        <location filename="../qml/KeyFields.qml" line="18"/>
+        <location filename="../qml/KeyFields.qml" line="12"/>
         <source>Password</source>
         <translation>Contraseña</translation>
     </message>
     <message>
-        <location filename="../qml/KeyFields.qml" line="19"/>
+        <location filename="../qml/KeyFields.qml" line="20"/>
         <source>The same password again</source>
         <translation>La misma contraseña otra vez</translation>
     </message>
     <message>
-        <location filename="../qml/KeyFields.qml" line="21"/>
+        <location filename="../qml/KeyFields.qml" line="22"/>
         <source>The two passwords are different.</source>
         <translation>Las dos contraseñas son distintas.</translation>
     </message>
     <message>
-        <location filename="../qml/KeyFields.qml" line="25"/>
+        <location filename="../qml/KeyFields.qml" line="26"/>
         <source>Use a key file too</source>
         <translation>Usar también un archivo llave</translation>
     </message>
     <message>
-        <location filename="../qml/KeyFields.qml" line="26"/>
-        <location filename="../qml/KeyFields.qml" line="33"/>
+        <location filename="../qml/KeyFields.qml" line="27"/>
+        <location filename="../qml/KeyFields.qml" line="34"/>
         <source>New key file</source>
         <translation>Nuevo archivo llave</translation>
     </message>
     <message>
-        <location filename="../qml/KeyFields.qml" line="28"/>
+        <location filename="../qml/KeyFields.qml" line="29"/>
         <source>Without this file the vault doesn&apos;t open. Keep a copy of it, away from the vault.</source>
         <translation>Sin este archivo la bóveda no se abre. Guarda una copia, lejos de la bóveda.</translation>
     </message>
     <message>
-        <location filename="../qml/KeyFields.qml" line="30"/>
+        <location filename="../qml/KeyFields.qml" line="31"/>
         <source>Key file</source>
         <translation>Archivo llave</translation>
     </message>
     <message>
-        <location filename="../qml/KeyFields.qml" line="36"/>
+        <location filename="../qml/KeyFields.qml" line="37"/>
         <source>Key files (*.keyx)</source>
         <translation>Archivos llave (*.keyx)</translation>
     </message>
@@ -487,6 +487,11 @@
         <location filename="../qml/KeySheet.qml" line="24"/>
         <source>Current key file</source>
         <translation>Archivo llave actual</translation>
+    </message>
+    <message>
+        <location filename="../qml/KeySheet.qml" line="26"/>
+        <source>New password</source>
+        <translation>Nueva contraseña</translation>
     </message>
     <message>
         <location filename="../qml/KeySheet.qml" line="27"/>
@@ -1200,138 +1205,143 @@
 <context>
     <name>Vault</name>
     <message>
-        <location filename="../src/vault.cpp" line="92"/>
+        <location filename="../src/vault.cpp" line="93"/>
         <source>The key file couldn&apos;t be read: %1</source>
         <translation>No se pudo leer el archivo llave: %1</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="98"/>
+        <location filename="../src/vault.cpp" line="99"/>
         <source>Type the password or choose the key file.</source>
         <translation>Escribe la contraseña o elige el archivo llave.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="125"/>
+        <location filename="../src/vault.cpp" line="127"/>
+        <source>This password or key file doesn&apos;t open the vault.</source>
+        <translation>Esta contraseña o archivo llave no abre la bóveda.</translation>
+    </message>
+    <message>
+        <location filename="../src/vault.cpp" line="129"/>
         <source>This vault was made by a newer program, and saving it here could lose data. Open it with KeePassXC.</source>
         <translation>Esta bóveda la hizo un programa más nuevo, y guardarla aquí podría perder datos. Ábrela con KeePassXC.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="144"/>
+        <location filename="../src/vault.cpp" line="148"/>
         <source>The vault can&apos;t be written over its own key file.</source>
         <translation>La bóveda no se puede escribir sobre su propio archivo llave.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="151"/>
+        <location filename="../src/vault.cpp" line="155"/>
         <source>Vault</source>
         <translation>Bóveda</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="160"/>
+        <location filename="../src/vault.cpp" line="166"/>
         <source>The vault couldn&apos;t be written: %1</source>
         <translation>No se pudo escribir la bóveda: %1</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="204"/>
+        <location filename="../src/vault.cpp" line="209"/>
         <source>The vault stays open: its last changes can&apos;t be written anywhere. %1</source>
         <translation>La bóveda sigue abierta: no hay dónde escribir los últimos cambios. %1</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="232"/>
+        <location filename="../src/vault.cpp" line="237"/>
         <source>The current password or key file isn&apos;t right.</source>
         <translation>La contraseña o el archivo llave actual no es correcto.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="249"/>
+        <location filename="../src/vault.cpp" line="254"/>
         <source>That file already exists. Choose another name.</source>
         <translation>Ese archivo ya existe. Elige otro nombre.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="297"/>
+        <location filename="../src/vault.cpp" line="302"/>
         <source>Not saved: %1</source>
         <translation>Sin guardar: %1</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="371"/>
+        <location filename="../src/vault.cpp" line="376"/>
         <source>The last changes couldn&apos;t go into the vault. They are in %1, with the same password.</source>
         <translation>Los últimos cambios no pudieron ir a la bóveda. Están en %1, con la misma contraseña.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="383"/>
+        <location filename="../src/vault.cpp" line="388"/>
         <source>The file of the vault is gone. Save to write it again.</source>
         <translation>El archivo de la bóveda ya no está. Guarda para escribirlo de nuevo.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="397"/>
+        <location filename="../src/vault.cpp" line="402"/>
         <source>Another program changed the vault, and it doesn&apos;t open with the same password anymore.</source>
         <translation>Otro programa cambió la bóveda, y ya no se abre con la misma contraseña.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="399"/>
+        <location filename="../src/vault.cpp" line="404"/>
         <source>Another program changed the vault. The changes made here can&apos;t be saved.</source>
         <translation>Otro programa cambió la bóveda. Los cambios hechos aquí no se pueden guardar.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="412"/>
+        <location filename="../src/vault.cpp" line="417"/>
         <source>Another program changed the vault. Its changes and yours are together now.</source>
         <translation>Otro programa cambió la bóveda. Sus cambios y los tuyos están ahora juntos.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="412"/>
+        <location filename="../src/vault.cpp" line="417"/>
         <source>Another program changed the vault. This is how it is now.</source>
         <translation>Otro programa cambió la bóveda. Así está ahora.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="527"/>
+        <location filename="../src/vault.cpp" line="532"/>
         <source>Expired</source>
         <translation>Caducada</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="529"/>
+        <location filename="../src/vault.cpp" line="534"/>
         <source>Weak password</source>
         <translation>Contraseña débil</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="551"/>
+        <location filename="../src/vault.cpp" line="556"/>
         <source>Another password</source>
         <translation>Otra contraseña</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="551"/>
+        <location filename="../src/vault.cpp" line="556"/>
         <source>Another title</source>
         <translation>Otro título</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="551"/>
+        <location filename="../src/vault.cpp" line="556"/>
         <source>Another username</source>
         <translation>Otro usuario</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="551"/>
+        <location filename="../src/vault.cpp" line="556"/>
         <source>Other details</source>
         <translation>Otros detalles</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="630"/>
-        <location filename="../src/vault.cpp" line="633"/>
+        <location filename="../src/vault.cpp" line="635"/>
+        <location filename="../src/vault.cpp" line="638"/>
         <source>This isn&apos;t a secret of one-time codes.</source>
         <translation>Esto no es un secreto de códigos de un solo uso.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="740"/>
+        <location filename="../src/vault.cpp" line="745"/>
         <source>%1 (copy)</source>
         <translation>%1 (copia)</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="824"/>
+        <location filename="../src/vault.cpp" line="829"/>
         <source>%1 is too big for a vault. The limit is 32 MB.</source>
         <translation>%1 es demasiado grande para una bóveda. El límite es 32 MB.</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="826"/>
+        <location filename="../src/vault.cpp" line="831"/>
         <source>The file couldn&apos;t be read: %1</source>
         <translation>No se pudo leer el archivo: %1</translation>
     </message>
     <message>
-        <location filename="../src/vault.cpp" line="862"/>
+        <location filename="../src/vault.cpp" line="867"/>
         <source>It isn&apos;t there anymore.</source>
         <translation>Ya no está.</translation>
     </message>

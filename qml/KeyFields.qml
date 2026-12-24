@@ -9,13 +9,14 @@ Column {
     property alias first: one
     property string keyFile
     property string problem
+    property string name: qsTr("Password")
     readonly property string password: one.text
     readonly property bool ready: one.text === two.text && (one.text !== "" || keyFile !== "")
     readonly property var force: app.vault.strength(one.text)
     signal accepted
     spacing: 10
     function reset() { one.text = two.text = keyFile = problem = ""; one.shown = false; }
-    SecretBox { id: one; width: parent.width; hint: qsTr("Password"); onAccepted: two.input.forceActiveFocus() }
+    SecretBox { id: one; width: parent.width; hint: fields.name; onAccepted: two.input.forceActiveFocus() }
     SecretBox { id: two; width: parent.width; hint: qsTr("The same password again"); shown: one.shown; eye: false; onAccepted: if (fields.ready) fields.accepted() }
     Strength { x: 4; width: parent.width - 8; level: fields.force.level; bits: fields.force.bits }
     Text { visible: two.text !== "" && one.text !== two.text; x: 4; text: qsTr("The two passwords are different."); color: Theme.warning; font.pixelSize: 12 }

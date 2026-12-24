@@ -17,6 +17,7 @@
 #include "keys/PasswordKey.h"
 
 #include <QCollator>
+#include <QCoreApplication>
 #include <QCryptographicHash>
 #include <QDir>
 #include <QFile>
@@ -120,7 +121,10 @@ void Vault::unlock(const QString &path, const QString &password, const QString &
         const bool ok = db->open(path, key, &why);
         setWorking(false);
         if (!ok) {
-            Q_EMIT refused(why);
+            // the words of the engine for a wrong key speak of a corrupt file
+            const char *text = "Invalid credentials were provided, please try again.\nIf this reoccurs, then your database file may be corrupt.";
+            const bool wrongKey = why.contains(QCoreApplication::translate("Kdbx4Reader", text)) || why.contains(QCoreApplication::translate("Kdbx3Reader", text));
+            Q_EMIT refused(wrongKey ? tr("This password or key file doesn't open the vault.") : why);
         } else if (db->hasMinorVersionMismatch()) {
             Q_EMIT refused(tr("This vault was made by a newer program, and saving it here could lose data. Open it with KeePassXC."));
         } else {
@@ -154,13 +158,14 @@ void Vault::create(const QString &path, const QString &name, const QString &pass
         db->setKdf(kdf);
         kdf->setRounds(AsyncTask::runAndWaitForFuture([kdf] { return kdf->benchmark(Kdf::DEFAULT_ENCRYPTION_TIME); }));
         QString why;
+        m_path = path;
+        backup(); // of what may be there already
         const bool ok = AsyncTask::runAndWaitForFuture([&] { return db->setKey(key, true, true); }) && db->saveAs(path, Database::Atomic, {}, &why);
         setWorking(false);
         if (!ok) {
             Q_EMIT refused(tr("The vault couldn't be written: %1").arg(why));
             return;
         }
-        m_path = path;
         take(db);
         Q_EMIT opened();
     });
