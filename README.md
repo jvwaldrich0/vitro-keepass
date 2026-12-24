@@ -105,6 +105,7 @@ Early, and developed on one machine: Arch Linux, Plasma 6.7, Qt 6.12. **Keep ano
 - Tested with `keepassxc-cli` 2.8.0 in both directions, with sample vaults only: passwords, key files, attachments, one-time codes, fields, groups.
 - Tested on X11 and on Wayland (KWin) in virtual screens. The signals of the screen locker and of sleep were simulated; a real suspend wasn't tried.
 - A vault of 5,000 entries opens, searches and lists its weak passwords without waits.
+- The Passwords tab of Dynamic Island is in [a pull request](https://github.com/jvwaldrich0/dynamic-island/pull/49), not in a release yet. Tried with this program on X11 only.
 - Not tried: vaults on network drives, and files saved by KeePass 2 for Windows or by phone apps.
 
 The interface is in English, Portuguese and Spanish; the languages are in `i18n/`. To run the tests: `cmake --build build --target tst_vault && ctest --test-dir build`.
