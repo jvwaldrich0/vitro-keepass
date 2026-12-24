@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Vitro KeePass
+GenericName=Password manager
+GenericName[es]=Gestor de contraseñas
+GenericName[pt]=Gerenciador de senhas
+Comment=Your passwords in a KDBX vault, which KeePassXC opens too
+Comment[es]=Tus contraseñas en un almacén KDBX, que KeePassXC también abre
+Comment[pt]=Suas senhas em um cofre KDBX, que o KeePassXC também abre
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/vitro-keepass %f
+Icon=@APP_ID@
+Terminal=false
+StartupNotify=true
+StartupWMClass=vitro-keepass
+Categories=Qt;KDE;Utility;Security;
+Keywords=password;vault;keepass;kdbx;totp;vitro;senha;cofre;contraseña;almacén;
